@@ -49,7 +49,7 @@ socket_sup (top-level supervisor)
 Clone the repository:
 
 ```bash
-git clone <repository-url>
+git clone https://github.com/fernandoareias/socket_tcp
 cd socket_acceptor
 ```
 
